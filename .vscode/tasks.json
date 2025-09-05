@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Launch HerAura Website",
+			"type": "shell",
+			"command": "start index.html",
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Open HerAura Website",
+			"type": "shell",
+			"command": "powershell -c \"Invoke-Item index.html\"",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

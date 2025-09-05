@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - HerAura Safety Accessories</title>
+    <meta name="description" content="Shop HerAura's complete collection of stylish safety accessories. Hair clips, pendants, and bracelets with subscription plans and bulk order options.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><h2>HerAura</h2></a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                <li class="nav-item"><a href="shop.html" class="nav-link active">Shop</a></li>
+                <li class="nav-item"><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+                <li class="nav-item"><a href="testimonials.html" class="nav-link">Reviews</a></li>
+                <li class="nav-item"><a href="business.html" class="nav-link">Business</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="#" class="nav-link cart-icon"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Shop HerAura</h1>
+            <p>Discover our complete collection of stylish safety accessories</p>
+        </div>
+    </section>
+
+    <!-- Shop Filters -->
+    <section class="shop-filters">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="search-filter">
+                    <input type="text" class="search-input" placeholder="Search products...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="category-filter">
+                    <select class="filter-select" id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="hair-clips">Hair Clips</option>
+                        <option value="pendants">Pendants</option>
+                        <option value="bracelets">Bracelets</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+                </div>
+                
+                <div class="price-filter">
+                    <select class="filter-select" id="price-filter">
+                        <option value="all">All Prices</option>
+                        <option value="under-2000">Under ₹2,000</option>
+                        <option value="2000-3000">₹2,000 - ₹3,000</option>
+                        <option value="above-3000">Above ₹3,000</option>
+                    </select>
+                </div>
+                
+                <div class="sort-filter">
+                    <select class="filter-select" id="sort-filter">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="product-grid-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Hair Clip - Available -->
+                <div class="product-card" data-category="hair-clips" data-price="2499" data-rating="4.9">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583292650898-7d22cd27ca6f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="HerAura Safety Hair Clip - Rose Gold">
+                        <div class="product-badge bestseller">Bestseller</div>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" data-product-id="hair-clip-1">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn quick-view-btn" data-product-id="hair-clip-1">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <h3>Safety Hair Clip - Rose Gold</h3>
+                        <p>Elegant design with full safety features</p>
+                        <div class="product-price">
+                            <span class="current-price">₹2,499</span>
+                            <span class="original-price">₹2,999</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" data-product='{"id":"hair-clip-1","name":"Safety Hair Clip - Rose Gold","price":2499,"image":"https://images.unsplash.com/photo-1583292650898-7d22cd27ca6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"}'>
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hair Clip - Silver -->
+                <div class="product-card" data-category="hair-clips" data-price="2499" data-rating="4.8">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="HerAura Safety Hair Clip - Silver">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" data-product-id="hair-clip-2">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn quick-view-btn" data-product-id="hair-clip-2">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <h3>Safety Hair Clip - Silver</h3>
+                        <p>Classic silver finish with premium features</p>
+                        <div class="product-price">
+                            <span class="current-price">₹2,499</span>
+                            <span class="original-price">₹2,999</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" data-product='{"id":"hair-clip-2","name":"Safety Hair Clip - Silver","price":2499,"image":"https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"}'>
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pendant - Coming Soon -->
+                <div class="product-card" data-category="pendants" data-price="1999" data-rating="0">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="HerAura Safety Pendant - Heart">
+                        <div class="product-badge coming-soon">Coming Soon</div>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" data-product-id="pendant-1">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Safety Pendant - Heart Shape</h3>
+                        <p>Elegant heart-shaped pendant with safety features</p>
+                        <div class="product-price">
+                            <span class="current-price">₹1,999</span>
+                        </div>
+                        <button class="btn btn-outline notify-btn" data-product="Safety Pendant - Heart Shape">
+                            <i class="fas fa-bell"></i> Notify Me
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bracelet - Coming Soon -->
+                <div class="product-card" data-category="bracelets" data-price="2799" data-rating="0">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="HerAura Safety Bracelet - Leather">
+                        <div class="product-badge coming-soon">Coming Soon</div>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" data-product-id="bracelet-1">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Safety Bracelet - Leather</h3>
+                        <p>Premium leather bracelet with advanced safety tech</p>
+                        <div class="product-price">
+                            <span class="current-price">₹2,799</span>
+                        </div>
+                        <button class="btn btn-outline notify-btn" data-product="Safety Bracelet - Leather">
+                            <i class="fas fa-bell"></i> Notify Me
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Premium Hair Clip - Coming Soon -->
+                <div class="product-card" data-category="hair-clips" data-price="3499" data-rating="0">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1506629905607-34e980d58455?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="HerAura Premium Hair Clip">
+                        <div class="product-badge premium">Premium</div>
+                        <div class="product-badge coming-soon">Coming Soon</div>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" data-product-id="hair-clip-premium">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Safety Hair Clip</h3>
+                        <p>Enhanced features with 72-hour battery life</p>
+                        <div class="product-price">
+                            <span class="current-price">₹3,499</span>
+                        </div>
+                        <button class="btn btn-outline notify-btn" data-product="Premium Safety Hair Clip">
+                            <i class="fas fa-bell"></i> Notify Me
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Accessory Kit -->
+                <div class="product-card" data-category="accessories" data-price="599" data-rating="4.7">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="HerAura Accessory Kit">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" data-product-id="accessory-kit">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn quick-view-btn" data-product-id="accessory-kit">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <h3>Essential Accessory Kit</h3>
+                        <p>Charging cable, cleaning cloth, and storage pouch</p>
+                        <div class="product-price">
+                            <span class="current-price">₹599</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" data-product='{"id":"accessory-kit","name":"Essential Accessory Kit","price":599,"image":"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"}'>
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section class="subscription-plans">
+        <div class="container">
+            <h2 class="section-title">Subscription Plans</h2>
+            <p class="section-subtitle">Choose a plan that keeps you protected with premium features and support</p>
+            
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <h3>Basic Plan</h3>
+                    <div class="plan-price">
+                        <span class="price">Free</span>
+                        <span class="period">Forever</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Basic SOS alerts</li>
+                        <li><i class="fas fa-check"></i> 3 emergency contacts</li>
+                        <li><i class="fas fa-check"></i> Mobile app access</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                    </ul>
+                    <button class="btn btn-outline">Current Plan</button>
+                </div>
+                
+                <div class="plan-card featured">
+                    <div class="plan-badge">Most Popular</div>
+                    <h3>Premium Plan</h3>
+                    <div class="plan-price">
+                        <span class="price">₹99</span>
+                        <span class="period">per month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Basic features</li>
+                        <li><i class="fas fa-check"></i> GPS tracking</li>
+                        <li><i class="fas fa-check"></i> Audio recording</li>
+                        <li><i class="fas fa-check"></i> 5 emergency contacts</li>
+                        <li><i class="fas fa-check"></i> Live location sharing</li>
+                        <li><i class="fas fa-check"></i> 24/7 priority support</li>
+                    </ul>
+                    <button class="btn btn-primary">Choose Plan</button>
+                </div>
+                
+                <div class="plan-card">
+                    <h3>Annual Plan</h3>
+                    <div class="plan-price">
+                        <span class="price">₹999</span>
+                        <span class="period">per year</span>
+                        <span class="savings">Save 15%</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Premium features</li>
+                        <li><i class="fas fa-check"></i> Extended battery optimization</li>
+                        <li><i class="fas fa-check"></i> Priority feature updates</li>
+                        <li><i class="fas fa-check"></i> Exclusive color options</li>
+                        <li><i class="fas fa-check"></i> Free accessory kit</li>
+                    </ul>
+                    <button class="btn btn-secondary">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bulk Orders -->
+    <section class="bulk-orders">
+        <div class="container">
+            <div class="bulk-content">
+                <div class="bulk-text">
+                    <h2>Bulk Orders & Institutional Partnerships</h2>
+                    <p>Special pricing for educational institutions, corporations, and NGOs committed to women's safety.</p>
+                    
+                    <div class="bulk-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-percentage"></i>
+                            <div>
+                                <h4>Volume Discounts</h4>
+                                <p>Up to 30% off on orders of 50+ units</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-cog"></i>
+                            <div>
+                                <h4>Custom Branding</h4>
+                                <p>Personalized devices with your organization's branding</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>Dedicated Support</h4>
+                                <p>Priority customer service and training sessions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bulk-actions">
+                        <a href="business.html" class="btn btn-primary">Learn More</a>
+                        <a href="contact.html" class="btn btn-outline">Get Quote</a>
+                    </div>
+                </div>
+                <div class="bulk-image">
+                    <img src="images/bulk-orders.jpg" alt="Bulk Orders Illustration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically inserted here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: ₹<span id="cart-total">0</span></strong>
+            </div>
+            <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+            <button class="btn btn-outline view-cart-btn">View Full Cart</button>
+        </div>
+    </div>
+    
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quick-view-modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body" id="quick-view-content">
+                <!-- Quick view content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HerAura</h3>
+                    <p>Empowering women with stylish safety solutions that blend seamlessly into modern life.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">All Products</a></li>
+                        <li><a href="#amazon">Amazon</a></li>
+                        <li><a href="#flipkart">Flipkart</a></li>
+                        <li><a href="#myntra">Myntra</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="track-order.html">Track Order</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#warranty">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with our latest products and safety tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HerAura. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-bubble">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chat-tooltip">Need help? Chat with us!</div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>
